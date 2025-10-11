@@ -31,6 +31,7 @@ export default function Home() {
     const visited = new Set();
 
     const dfs = (currentName, target, currentPath) => {
+      console.log(currentName,target,currentPath)
       if (currentName === target) {
         allPaths.push([...currentPath]);
         return;
@@ -43,7 +44,6 @@ export default function Home() {
       visited.add(currentName);
 
       const digimon = parsedData.find(d => d.name === currentName);
-
       // Forward digivolutions
       if (digimon && digimon.digivolutions) {
         for (const evolution of digimon.digivolutions) {

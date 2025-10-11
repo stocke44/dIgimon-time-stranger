@@ -1,0 +1,184 @@
+import { useState, useMemo } from 'react';
+import Link from 'next/link';
+import { Geist, Geist_Mono } from 'next/font/google';
+import digimonData from '../public/data/digimon-data.json';
+import { getImageUrl } from '../utils/digimon';
+
+const geistSans = Geist({
+  variable: '--font-geist-sans',
+  subsets: ['latin'],
+});
+
+const geistMono = Geist_Mono({
+  variable: '--font-geist-mono',
+  subsets: ['latin'],
+});
+
+interface Skill {
+  name: string;
+  description: string;
+  spCost: number;
+  accuracy: string;
+  critRate: string;
+  power: number;
+  icon: string;
+}
+
+interface DigimonWithSkill {
+  digimonName: string;
+  skillType: 'base' | 'attachment';
+}
+
+export default function Skills() {
+  const [searchTerm, setSearchTerm] = useState('');
+  const [showSuggestions, setShowSuggestions] = useState(false);
+  const [displayCount, setDisplayCount] = useState(15);
+
+  // Extract all unique skills from all digimon
+  const allSkills = useMemo(() => {
+    const skillsMap = new Map<string, { skill: Skill; digimon: DigimonWithSkill[] }>();
+
+    digimonData.forEach((digimon: any) => {
+      // Process base skills
+      if (digimon.baseSkills) {
+        digimon.baseSkills.forEach((skill: Skill) => {
+          if (!skillsMap.has(skill.name)) {
+            skillsMap.set(skill.name, {
+              skill: skill,
+              digimon: [],
+            });
+          }
+          skillsMap.get(skill.name)!.digimon.push({
+            digimonName: digimon.name,
+            skillType: 'base',
+          });
+        });
+      }
+
+      // Process attachment skills
+      if (digimon.attachmentSkills) {
+        digimon.attachmentSkills.forEach((skill: Skill) => {
+          if (!skillsMap.has(skill.name)) {
+            skillsMap.set(skill.name, {
+              skill: skill,
+              digimon: [],
+            });
+          }
+          skillsMap.get(skill.name)!.digimon.push({
+            digimonName: digimon.name,
+            skillType: 'attachment',
+          });
+        });
+      }
+    });
+
+    return Array.from(skillsMap.entries()).map(([name, data]) => ({
+      name,
+      ...data,
+    }));
+  }, []);
+
+  // Filter skills based on search term
+  const filteredSkills = useMemo(() => {
+    if (!searchTerm) return allSkills;
+    return allSkills.filter((s) =>
+      s.name.toLowerCase().includes(searchTerm.toLowerCase())
+    );
+  }, [searchTerm, allSkills]);
+
+  const handleSearch = (value: string) => {
+    setSearchTerm(value);
+    setShowSuggestions(value.length > 0);
+  };
+
+  const handleSelectSkill = (skillName: string) => {
+    setSearchTerm(skillName);
+    setShowSuggestions(false);
+  };
+
+  const loadMore = () => {
+    setDisplayCount(prev => prev + 15);
+  };
+
+  return (
+    <div
+      className={`${geistSans.className} ${geistMono.className} font-sans min-h-screen bg-gray-900 text-white`}
+    >
+      <div className="container mx-auto p-8">
+        <h1 className="text-4xl font-bold mb-4">Digimon Skills</h1>
+
+        <p className="mb-8 text-gray-300">
+          Browse and search through all available Digimon skills. Click on any skill to see detailed information and which Digimon can learn it.
+        </p>
+
+        {/* Search Input */}
+        <div className="mb-8 relative max-w-md">
+          <label className="block mb-2 font-semibold">Search Skills</label>
+          <input
+            type="text"
+            value={searchTerm}
+            onChange={(e) => handleSearch(e.target.value)}
+            onFocus={() => searchTerm && setShowSuggestions(true)}
+            placeholder="Search for a skill..."
+            className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-800 text-white"
+          />
+          {showSuggestions && filteredSkills.length > 0 && (
+            <ul className="absolute z-10 w-full bg-gray-800 border border-gray-600 rounded-lg mt-1 max-h-60 overflow-y-auto shadow-lg">
+              {filteredSkills.slice(0, 20).map((skillData) => (
+                <li
+                  key={skillData.name}
+                  onClick={() => handleSelectSkill(skillData.name)}
+                  className="px-4 py-2 text-white hover:bg-gray-700 cursor-pointer"
+                >
+                  {skillData.name}
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+
+        {/* Skills List */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {filteredSkills.slice(0, displayCount).map((skillData) => (
+            <Link
+              key={skillData.name}
+              href={`/skills/${getImageUrl(skillData.name)}`}
+              className="bg-gray-800 rounded-lg p-4 border border-gray-700 hover:border-blue-500 transition-colors cursor-pointer"
+            >
+              <h3 className="text-xl font-semibold mb-2 text-blue-400">
+                {skillData.name}
+              </h3>
+              <div className="mt-3 text-xs text-gray-500">
+                {skillData.digimon.length} Digimon can learn this skill
+              </div>
+            </Link>
+          ))}
+        </div>
+
+        {/* Load More Button */}
+        {displayCount < filteredSkills.length && (
+          <div className="flex justify-center mt-6">
+            <button
+              onClick={loadMore}
+              className="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-semibold"
+            >
+              Load More ({Math.min(15, filteredSkills.length - displayCount)} more)
+            </button>
+          </div>
+        )}
+
+        {filteredSkills.length === 0 && searchTerm && (
+          <div className="text-center text-gray-400 mt-8">
+            No skills found matching "{searchTerm}"
+          </div>
+        )}
+
+        {!searchTerm && (
+          <div className="mt-6 text-center text-gray-400">
+            Total Skills: {allSkills.length}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}

@@ -23,11 +23,11 @@ export default function Header() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex space-x-8">
-            <Link href="/" className="text-gray-300 hover:text-blue-400 transition">
-              Homepage
-            </Link>
             <Link href="/digi-path" className="text-gray-300 hover:text-blue-400 transition">
               Digi Path
+            </Link>
+            <Link href="/family-tree" className="text-gray-300 hover:text-blue-400 transition">
+              Family Tree
             </Link>
             <Link href="/skills" className="text-gray-300 hover:text-blue-400 transition">
               Skills
@@ -63,18 +63,18 @@ export default function Header() {
           <div className="md:hidden pb-4">
             <div className="flex flex-col space-y-2">
               <Link
-                href="/"
-                className="text-gray-300 hover:bg-gray-800 px-3 py-2 rounded-md"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Homepage
-              </Link>
-              <Link
                 href="/digi-path"
                 className="text-gray-300 hover:bg-gray-800 px-3 py-2 rounded-md"
                 onClick={() => setIsMenuOpen(false)}
               >
                 Digi Path
+              </Link>
+              <Link
+                href="/family-tree"
+                className="text-gray-300 hover:bg-gray-800 px-3 py-2 rounded-md"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Family Tree
               </Link>
               <Link
                 href="/skills"

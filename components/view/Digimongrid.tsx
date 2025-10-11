@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import digimonData from '../../public/data/digimon-data.json';
+import { getImageUrl, getDigimonImagePath } from '../../utils/digimon';
 
 interface Digimon {
     number: string;
@@ -36,13 +37,6 @@ export default function DigimonGrid() {
 
     const uniqueTypes = Array.from(new Set(digimons.map(d => d.type))).sort();
 
-    const getImageUrl = (name: string) => {
-        return name
-            .toLowerCase()
-            .replace(/\s+/g, '-')        // Spaces become -
-            .replace(/[()]/g, '')        // Remove parenthesis
-            .replace(/\+/g, 'plus');     // + symbols become plus
-    };
 
     if (isLoading) {
         return <div>Loading Digimon data...</div>;
@@ -78,7 +72,7 @@ export default function DigimonGrid() {
                     >
                         <div className='img-wrap h-[125px] w-[125px]'>
                             <img
-                                src={`/images/digimon/${getImageUrl(digimon.name)}.png`}
+                                src={getDigimonImagePath(digimon.name)}
                                 alt={digimon.name}
                                 className="w-full h-auto rounded"
                                 onError={(e) => {
