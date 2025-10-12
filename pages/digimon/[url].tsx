@@ -51,19 +51,6 @@ interface Digimon {
   };
 }
 
-const resistanceColors: { [key: string]: string } = {
-  fire: 'text-red-400',
-  water: 'text-blue-400',
-  plant: 'text-green-400',
-  ice: 'text-cyan-400',
-  elec: 'text-yellow-400',
-  earth: 'text-amber-700',
-  steel: 'text-gray-400',
-  wind: 'text-teal-400',
-  light: 'text-white',
-  dark: 'text-purple-400',
-  null: 'text-gray-500',
-};
 
 export default function DigimonDetail() {
   const router = useRouter();
@@ -93,20 +80,32 @@ export default function DigimonDetail() {
     );
   }
 
-  const getResistanceColor = (value: number) => {
-    if (value < 0.5) return 'text-green-400'; // Resistant
-    if (value === 0.5) return 'text-blue-400'; // Strong resistance
-    if (value === 1) return 'text-gray-400'; // Neutral
-    if (value === 1.5) return 'text-orange-400'; // Weak
-    return 'text-red-400'; // Very weak
+  const basePath = process.env.NODE_ENV === 'production' ? '/dIgimon-time-stranger' : '';
+
+  const getDamageIcon = (value: number) => {
+    if (value === 0) return `${basePath}/images/icons/no-damage-icon.png`;
+    if (value === 0.5) return `${basePath}/images/icons/half-damage-icon.png`;
+    if (value === 1) return `${basePath}/images/icons/no-effect-icon.png`;
+    if (value === 1.5) return `${basePath}/images/icons/one-and-half-damage-icon.png`;
+    if (value === 2) return `${basePath}/images/icons/double-damage-icon.png`;
+    return `${basePath}/images/icons/no-damage-icon.png`;
   };
 
-  const getResistanceLabel = (value: number) => {
-    if (value < 0.5) return 'Immune';
-    if (value === 0.5) return 'Resistant';
-    if (value === 1) return 'Neutral';
-    if (value === 1.5) return 'Weak';
-    return 'Very Weak';
+  const getTypeIcon = (type: string) => {
+    const typeMap: { [key: string]: string } = {
+      fire: 'fire-icon.png',
+      water: 'water-icon.png',
+      plant: 'plant-icon.png',
+      ice: 'ice-icon.png',
+      elec: 'electricity-icon.png',
+      earth: 'earth-icon.png',
+      steel: 'steel-icon.png',
+      wind: 'wind-icon.png',
+      light: 'light-icon.png',
+      dark: 'dark-icon.png',
+      null: 'null-icon.png',
+    };
+    return `${basePath}/images/icons/${typeMap[type] || 'null-icon.png'}`;
   };
 
   return (
@@ -318,14 +317,23 @@ export default function DigimonDetail() {
           <h2 className="text-2xl font-bold mb-4">Type Resistances</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
             {Object.entries(digimon.resistances).map(([type, value]) => (
-              <div key={type} className="bg-gray-700 rounded-lg p-3">
-                <div className={`text-xs font-semibold uppercase ${resistanceColors[type]}`}>
-                  {type}
+              <div key={type} className="bg-gray-700 rounded-lg p-3 flex flex-col items-center">
+                <div className="relative w-12 h-12 mb-2">
+                  <Image
+                    src={getTypeIcon(type)}
+                    alt={type}
+                    fill
+                    className="object-contain"
+                  />
                 </div>
-                <div className={`text-lg font-bold ${getResistanceColor(value)}`}>
-                  {value}x
+                <div className="relative w-10 h-10">
+                  <Image
+                    src={getDamageIcon(value)}
+                    alt={`${value}x damage`}
+                    fill
+                    className="object-contain"
+                  />
                 </div>
-                <div className="text-xs text-gray-400">{getResistanceLabel(value)}</div>
               </div>
             ))}
           </div>

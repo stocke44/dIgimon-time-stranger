@@ -18,6 +18,7 @@ export default function DigimonGrid() {
     const [displayCount, setDisplayCount] = useState(25);
     const [searchTerm, setSearchTerm] = useState('');
     const [typeFilter, setTypeFilter] = useState('');
+    const [stageFilter, setStageFilter] = useState('');
 
     useEffect(() => {
         // Simulate data loading
@@ -32,10 +33,12 @@ export default function DigimonGrid() {
     const filteredDigimons = digimons.filter(digimon => {
         const matchesSearch = digimon.name.toLowerCase().includes(searchTerm.toLowerCase());
         const matchesType = typeFilter === '' || digimon.type === typeFilter;
-        return matchesSearch && matchesType;
+        const matchesStage = stageFilter === '' || digimon.stage === stageFilter;
+        return matchesSearch && matchesType && matchesStage;
     });
 
     const uniqueTypes = Array.from(new Set(digimons.map(d => d.type))).sort();
+    const uniqueStages = Array.from(new Set(digimons.map(d => d.stage))).sort();
 
 
     if (isLoading) {
@@ -50,16 +53,26 @@ export default function DigimonGrid() {
                     placeholder="Search by name..."
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
-                    className="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="flex-1 px-4 py-2 border border-gray-300 rounded-lg bg-gray-800 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
                 <select
                     value={typeFilter}
                     onChange={(e) => setTypeFilter(e.target.value)}
-                    className="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="px-4 py-2 border border-gray-300 rounded-lg bg-gray-800 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer"
                 >
                     <option value="">All Types</option>
                     {uniqueTypes.map(type => (
                         <option key={type} value={type}>{type}</option>
+                    ))}
+                </select>
+                <select
+                    value={stageFilter}
+                    onChange={(e) => setStageFilter(e.target.value)}
+                    className="px-4 py-2 border border-gray-300 rounded-lg bg-gray-800 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer"
+                >
+                    <option value="">All Stages</option>
+                    {uniqueStages.map(stage => (
+                        <option key={stage} value={stage}>{stage}</option>
                     ))}
                 </select>
             </div>
