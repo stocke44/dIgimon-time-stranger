@@ -1,8 +1,10 @@
 import { useState, useMemo } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Geist, Geist_Mono } from 'next/font/google';
 import digimonData from '../public/data/digimon-data.json';
-import { getImageUrl } from '../utils/digimon';
+import skillsData from '../public/data/skills.json';
+import { getImageUrl, getSkillIconPath } from '../utils/digimon';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -72,10 +74,15 @@ export default function Skills() {
       }
     });
 
-    return Array.from(skillsMap.entries()).map(([name, data]) => ({
-      name,
-      ...data,
-    }));
+    return Array.from(skillsMap.entries()).map(([name, data]) => {
+      // Find matching metadata from skills.json
+      const metadata = skillsData.find((s) => s.name === name);
+      return {
+        name,
+        ...data,
+        metadata,
+      };
+    });
   }, []);
 
   // Filter skills based on search term
@@ -145,11 +152,30 @@ export default function Skills() {
               href={`/skills/${getImageUrl(skillData.name)}`}
               className="bg-gray-800 rounded-lg p-4 border border-gray-700 hover:border-blue-500 transition-colors cursor-pointer"
             >
-              <h3 className="text-xl font-semibold mb-2 text-blue-400">
-                {skillData.name}
-              </h3>
-              <div className="mt-3 text-xs text-gray-500">
-                {skillData.digimon.length} Digimon can learn this skill
+              <div className="flex items-start gap-3">
+                {skillData.metadata?.imageName && (
+                  <div className="relative w-12 h-12 flex-shrink-0">
+                    <Image
+                      src={getSkillIconPath(skillData.metadata.imageName)}
+                      alt={skillData.name}
+                      fill
+                      className="object-contain"
+                    />
+                  </div>
+                )}
+                <div className="flex-1">
+                  <h3 className="text-xl font-semibold mb-1 text-blue-400">
+                    {skillData.name}
+                  </h3>
+                  {skillData.metadata?.damageType && (
+                    <div className="text-xs text-yellow-400 mb-2">
+                      {skillData.metadata.damageType}
+                    </div>
+                  )}
+                  <div className="text-xs text-gray-500">
+                    {skillData.digimon.length} Digimon can learn this skill
+                  </div>
+                </div>
               </div>
             </Link>
           ))}

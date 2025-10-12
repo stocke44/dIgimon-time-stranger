@@ -31,7 +31,8 @@ export default function DigimonGrid() {
     };
 
     const filteredDigimons = digimons.filter(digimon => {
-        const matchesSearch = digimon.name.toLowerCase().includes(searchTerm.toLowerCase());
+        const matchesSearch = digimon.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                            digimon.number.toLowerCase().includes(searchTerm.toLowerCase());
         const matchesType = typeFilter === '' || digimon.type === typeFilter;
         const matchesStage = stageFilter === '' || digimon.stage === stageFilter;
         return matchesSearch && matchesType && matchesStage;
@@ -50,7 +51,7 @@ export default function DigimonGrid() {
             <div className="p-5 pt-8 flex gap-4">
                 <input
                     type="text"
-                    placeholder="Search by name..."
+                    placeholder="Search by name or number..."
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
                     className="flex-1 px-4 py-2 border border-gray-300 rounded-lg bg-gray-800 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -81,7 +82,7 @@ export default function DigimonGrid() {
                     <Link
                         key={digimon.number}
                         href={`/digimon/${getImageUrl(digimon.name)}`}
-                        className={`card border-3 border-gray-300 rounded-lg p-2.5 text-center basis-[calc(20%_-_20px)] flex justify-between transition-all duration-300 cursor-pointer hover:scale-110 hover:shadow-[0_0_20px_rgba(255,165,0,0.6)] hover:border-orange-500 ${(index + 1) % 5 === 0 ? 'mr-0' : ''}`}
+                        className={`card border-3 border-gray-300 rounded-lg p-2.5 text-center basis-[calc(20%_-_20px)] flex items-center justify-between transition-all duration-300 cursor-pointer hover:scale-110 hover:shadow-[0_0_20px_rgba(255,165,0,0.6)] hover:border-orange-500 ${(index + 1) % 5 === 0 ? 'mr-0' : ''}`}
                     >
                         <div className='img-wrap h-[125px] w-[125px]'>
                             <img
@@ -95,7 +96,11 @@ export default function DigimonGrid() {
                             />
                         </div>
                         <div className='content-wrap w-[50%]'>
-                            <h3 className="my-2.5 mx-0 mt-2.5 mb-1.5">{digimon.name}</h3>
+                            <h3 className="my-2.5 mx-0 mt-2.5 mb-1.5">
+                                <span className="text-gray-400 text-sm">#{digimon.number}</span>
+                                <br />
+                                {digimon.name}
+                            </h3>
                             <p className="my-1.5 mx-0 text-sm text-gray-600">{digimon.stage}</p>
                             <p className="my-1.5 mx-0 text-sm text-gray-500">{digimon.type}</p>
                         </div>

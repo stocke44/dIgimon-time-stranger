@@ -5,12 +5,12 @@
     "imageName": "fire-icon.png"
   },
   {
-    "name": "Acid Bubbles (Water)",
+    "name": "Acid Bubbles",
     "damageType": "Physical",
     "imageName": "water-icon.png"
   },
   {
-    "name": "Adhesive Bubble Blow (-10% SPD)",
+    "name": "Adhesive Bubble Blow",
     "damageType": "Debuff",
     "imageName": "debuff-icon.png"
   },
@@ -1147,6 +1147,11 @@
   {
     "name": "Stun Beat Blow",
     "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+    {
+    "name": "Super Shocker",
+    "damageType": "Magic",
     "imageName": "electricity-icon.png"
   },
   {

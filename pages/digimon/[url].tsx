@@ -5,7 +5,8 @@ import Link from 'next/link';
 import { Geist, Geist_Mono } from 'next/font/google';
 import digimonData from '../../public/data/digimon-data.json';
 import parsedData from '../../public/data/parsed.json';
-import { getImageUrl, getDigimonImagePath } from '../../utils/digimon';
+import skillsData from '../../public/data/skills.json';
+import { getImageUrl, getDigimonImagePath, getSkillIconPath } from '../../utils/digimon';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -262,22 +263,44 @@ export default function DigimonDetail() {
             <h2 className="text-2xl font-bold mb-4">Base Skills</h2>
             {digimon.baseSkills && digimon.baseSkills.length > 0 ? (
               <div className="space-y-3">
-                {digimon.baseSkills.map((skill, idx) => (
-                  <Link
-                    key={idx}
-                    href={`/skills/${getImageUrl(skill.name)}`}
-                    className="block bg-gray-700 rounded-lg p-3 hover:bg-gray-600 transition-colors"
-                  >
-                    <div className="font-semibold text-blue-400 mb-1">{skill.name}</div>
-                    <div className="text-xs text-gray-300 mb-2">{skill.description}</div>
-                    <div className="flex gap-3 text-xs">
-                      <span className="text-gray-400">SP: {skill.spCost}</span>
-                      <span className="text-gray-400">Power: {skill.power}</span>
-                      <span className="text-gray-400">Acc: {skill.accuracy}%</span>
-                      <span className="text-gray-400">Crit: {skill.critRate}%</span>
-                    </div>
-                  </Link>
-                ))}
+                {digimon.baseSkills.map((skill, idx) => {
+                  const metadata = skillsData.find((s) => s.name === skill.name);
+                  return (
+                    <Link
+                      key={idx}
+                      href={`/skills/${getImageUrl(skill.name)}`}
+                      className="block bg-gray-700 rounded-lg p-3 hover:bg-gray-600 transition-colors"
+                    >
+                      <div className="flex items-start gap-3">
+                        {metadata?.imageName && (
+                          <div className="relative w-10 h-10 flex-shrink-0">
+                            <Image
+                              src={getSkillIconPath(metadata.imageName)}
+                              alt={skill.name}
+                              fill
+                              className="object-contain"
+                            />
+                          </div>
+                        )}
+                        <div className="flex-1">
+                          <div className="font-semibold text-blue-400 mb-1">{skill.name}</div>
+                          {metadata?.damageType && (
+                            <div className="text-xs text-yellow-400 mb-1">
+                              {metadata.damageType}
+                            </div>
+                          )}
+                          <div className="text-xs text-gray-300 mb-2">{skill.description}</div>
+                          <div className="flex gap-3 text-xs">
+                            <span className="text-gray-400">SP: {skill.spCost}</span>
+                            <span className="text-gray-400">Power: {skill.power}</span>
+                            <span className="text-gray-400">Acc: {skill.accuracy}%</span>
+                            <span className="text-gray-400">Crit: {skill.critRate}%</span>
+                          </div>
+                        </div>
+                      </div>
+                    </Link>
+                  );
+                })}
               </div>
             ) : (
               <div className="text-gray-400 text-sm">No base skills</div>
@@ -289,22 +312,44 @@ export default function DigimonDetail() {
             <h2 className="text-2xl font-bold mb-4">Attachment Skills</h2>
             {digimon.attachmentSkills && digimon.attachmentSkills.length > 0 ? (
               <div className="space-y-3">
-                {digimon.attachmentSkills.map((skill, idx) => (
-                  <Link
-                    key={idx}
-                    href={`/skills/${getImageUrl(skill.name)}`}
-                    className="block bg-gray-700 rounded-lg p-3 hover:bg-gray-600 transition-colors"
-                  >
-                    <div className="font-semibold text-purple-400 mb-1">{skill.name}</div>
-                    <div className="text-xs text-gray-300 mb-2">{skill.description}</div>
-                    <div className="flex gap-3 text-xs">
-                      <span className="text-gray-400">SP: {skill.spCost}</span>
-                      <span className="text-gray-400">Power: {skill.power}</span>
-                      <span className="text-gray-400">Acc: {skill.accuracy}%</span>
-                      <span className="text-gray-400">Crit: {skill.critRate}%</span>
-                    </div>
-                  </Link>
-                ))}
+                {digimon.attachmentSkills.map((skill, idx) => {
+                  const metadata = skillsData.find((s) => s.name === skill.name);
+                  return (
+                    <Link
+                      key={idx}
+                      href={`/skills/${getImageUrl(skill.name)}`}
+                      className="block bg-gray-700 rounded-lg p-3 hover:bg-gray-600 transition-colors"
+                    >
+                      <div className="flex items-start gap-3">
+                        {metadata?.imageName && (
+                          <div className="relative w-10 h-10 flex-shrink-0">
+                            <Image
+                              src={getSkillIconPath(metadata.imageName)}
+                              alt={skill.name}
+                              fill
+                              className="object-contain"
+                            />
+                          </div>
+                        )}
+                        <div className="flex-1">
+                          <div className="font-semibold text-purple-400 mb-1">{skill.name}</div>
+                          {metadata?.damageType && (
+                            <div className="text-xs text-yellow-400 mb-1">
+                              {metadata.damageType}
+                            </div>
+                          )}
+                          <div className="text-xs text-gray-300 mb-2">{skill.description}</div>
+                          <div className="flex gap-3 text-xs">
+                            <span className="text-gray-400">SP: {skill.spCost}</span>
+                            <span className="text-gray-400">Power: {skill.power}</span>
+                            <span className="text-gray-400">Acc: {skill.accuracy}%</span>
+                            <span className="text-gray-400">Crit: {skill.critRate}%</span>
+                          </div>
+                        </div>
+                      </div>
+                    </Link>
+                  );
+                })}
               </div>
             ) : (
               <div className="text-gray-400 text-sm">No attachment skills</div>
