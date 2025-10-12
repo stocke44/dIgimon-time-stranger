@@ -134,12 +134,12 @@ export default function SkillDetail() {
 
             <div className="bg-gray-700 rounded-lg p-4">
               <div className="text-xs text-gray-400 mb-1">Accuracy</div>
-              <div className="text-2xl font-bold text-green-400">{skill.accuracy}%</div>
+              <div className="text-2xl font-bold text-green-400">{skill.accuracy}</div>
             </div>
 
             <div className="bg-gray-700 rounded-lg p-4">
               <div className="text-xs text-gray-400 mb-1">Crit Rate</div>
-              <div className="text-2xl font-bold text-yellow-400">{skill.critRate}%</div>
+              <div className="text-2xl font-bold text-yellow-400">{skill.critRate}</div>
             </div>
           </div>
         </div>
