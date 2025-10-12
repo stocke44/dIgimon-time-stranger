@@ -2,6 +2,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useState } from 'react';
 
+// Get the base path from environment or use empty string for local dev
+const basePath = process.env.NODE_ENV === 'production' ? '/dIgimon-time-stranger' : '';
+
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -12,7 +15,7 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image
-              src="/images/icons/Digivice.png"
+              src={`${basePath}/images/icons/Digivice.png`}
               alt="Digivice Logo"
               width={40}
               height={40}

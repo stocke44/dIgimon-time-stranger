@@ -2,6 +2,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { Geist, Geist_Mono } from "next/font/google";
 import parsedData from "../public/data/parsed.json";
+import { getDigimonImagePath } from "../utils/digimon";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -212,11 +213,26 @@ export default function Home() {
                 <div className="flex flex-col gap-3">
                   {path.map((step, stepIndex) => (
                     <div key={stepIndex}>
-                      <div className="flex items-center gap-2">
-                        <span className="font-semibold text-blue-400">{step.name}</span>
-                        {step.type === 'de-digivolve' && (
-                          <span className="text-xs bg-red-600 text-white px-2 py-0.5 rounded">De-Digivolve</span>
-                        )}
+                      <div className="flex items-start gap-3">
+                        <div className="flex flex-col items-center">
+                          <div className="relative w-12 h-12 flex-shrink-0">
+                            <Image
+                              src={getDigimonImagePath(step.name)}
+                              alt={step.name}
+                              fill
+                              className="object-contain"
+                              onError={(e) => {
+                                e.target.style.display = 'none';
+                              }}
+                            />
+                          </div>
+                          <div className="flex items-center gap-2 mt-1">
+                            <span className="font-semibold text-blue-400 text-sm">{step.name}</span>
+                            {step.type === 'de-digivolve' && (
+                              <span className="text-xs bg-red-600 text-white px-2 py-0.5 rounded">De-Digivolve</span>
+                            )}
+                          </div>
+                        </div>
                       </div>
                       {step.requirements && step.requirements.length > 0 && (
                         <div className="ml-4 mt-1 text-sm text-gray-400">

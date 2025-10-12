@@ -5,8 +5,8 @@ const nextConfig: NextConfig = {
   /* config options here */
   reactStrictMode: true,
   output: 'export', // Enable static exports
-  basePath: isProd ? '/dIgimon-time-stranger/' : '',
-  assetPrefix: isProd ? '/dIgimon-time-stranger/' : '',
+  basePath: isProd ? '/dIgimon-time-stranger' : '',
+  assetPrefix: isProd ? '/dIgimon-time-stranger' : '',
   images: {
     unoptimized: true, // Required for static export
   },
