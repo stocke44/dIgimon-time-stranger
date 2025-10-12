@@ -38,7 +38,7 @@ export default function Skills() {
   const allSkills = useMemo(() => {
     const skillsMap = new Map<string, { skill: Skill; digimon: DigimonWithSkill[] }>();
 
-    digimonData.forEach((digimon: any) => {
+    digimonData.forEach((digimon) => {
       // Process base skills
       if (digimon.baseSkills) {
         digimon.baseSkills.forEach((skill: Skill) => {
@@ -169,7 +169,7 @@ export default function Skills() {
 
         {filteredSkills.length === 0 && searchTerm && (
           <div className="text-center text-gray-400 mt-8">
-            No skills found matching "{searchTerm}"
+            No skills found matching &quot;{searchTerm}&quot;
           </div>
         )}
 

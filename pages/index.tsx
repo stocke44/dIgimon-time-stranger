@@ -1,4 +1,3 @@
-import Image from "next/image";
 import DigimonGrid from "@/components/view/Digimongrid";
 import { Geist, Geist_Mono } from "next/font/google";
 

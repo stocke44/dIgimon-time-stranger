@@ -71,12 +71,12 @@ export default function DigimonDetail() {
 
   const digimon = useMemo(() => {
     if (!url || typeof url !== 'string') return null;
-    return digimonData.find((d: any) => getImageUrl(d.name) === url) as Digimon | undefined;
+    return digimonData.find((d) => getImageUrl(d.name) === url) as Digimon | undefined;
   }, [url]);
 
   const evolutionData = useMemo(() => {
     if (!digimon) return null;
-    return parsedData.find((d: any) => d.name === digimon.name);
+    return parsedData.find((d) => d.name === digimon.name);
   }, [digimon]);
 
   if (!digimon) {

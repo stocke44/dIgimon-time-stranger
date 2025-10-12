@@ -44,7 +44,7 @@ export default function SkillDetail() {
     const digimonList: DigimonWithSkill[] = [];
 
     // Search through all digimon for this skill
-    digimonData.forEach((digimon: any) => {
+    digimonData.forEach((digimon) => {
       // Check base skills
       if (digimon.baseSkills) {
         const baseSkill = digimon.baseSkills.find(
@@ -103,7 +103,8 @@ export default function SkillDetail() {
     );
   }
 
-  const { skill, digimon } = skillData;
+  const skill: Skill = skillData.skill;
+  const digimon: DigimonWithSkill[] = skillData.digimon;
 
   return (
     <div
