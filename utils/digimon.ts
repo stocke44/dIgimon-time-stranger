@@ -2,6 +2,9 @@
  * Utility functions for Digimon operations
  */
 
+// Get the base path from environment or use empty string for local dev
+const basePath = process.env.NODE_ENV === 'production' ? '/dIgimon-time-stranger' : '';
+
 /**
  * Converts a Digimon name to a URL-safe image filename
  * @param name - The Digimon name
@@ -27,5 +30,5 @@ export const getImageUrl = (name: string): string => {
  * @returns The full path to the image
  */
 export const getDigimonImagePath = (name: string): string => {
-    return `/images/digimon/${getImageUrl(name)}.png`;
+    return `${basePath}/images/digimon/${getImageUrl(name)}.png`;
 };
