@@ -1,0 +1,2272 @@
+[
+  {
+    "name": "Acid Bubbles (Fire)",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Acid Bubbles (Water)",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Adhesive Bubble Blow (-10% SPD)",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Adhesive Bubble Blow (-15% SPD)",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Air Bubbles",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Air Shot",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "All-Out Bombardment",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Ambush Crunch",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Animal Nail",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Atomic Blaster",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Attract Echo",
+    "damageType": "Buff",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Baby Breath",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Baluluna Gale",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Bear Fist",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Berserk Sword",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Bit Fire",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Bite",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Black Pearl Blast",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Blast Fire",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Blaze Sonic Breath",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Blinded",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Blinding Ray",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Blue Blaster",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Blue Flare Breath",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Bolt Break Knockdown",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Bowling Storm",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Branch Drain",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Brown Stingers",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Bubbles",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Bunny Blades",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Burning Fist",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Celestial Arrow",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Chaos Degradation",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Cherry Bomb",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Chrono Breaker",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Cog Crusher",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Cold Flame",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Corona Flame",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Crazy Giggle",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Crimson Curse",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Crimson Wave of the Beast King",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Cross Blade",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Crystal Cloud",
+    "damageType": "Magic",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Dark Despair",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Dark Explosion",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Dark Pupil",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Darkness Wave",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Darkside Quake",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Darkstrom",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Data Crusher",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Dead Angle Horn",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Death Charm",
+    "damageType": "HP Damage",
+    "imageName": "hp-damage-icon.png"
+  },
+  {
+    "name": "Death Claw",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Death Parade Blaster",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Demi Darts",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Desolation Claw",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Destruction Grenade",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Diamond Shell",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Diamond Storm",
+    "damageType": "Magic",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Digital Bomb",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Disaster Blaster",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "DJ Shooter",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Double Backhand",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Downward Cleave",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Dragon Impulse",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Drill Spin",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Dual Swallow Reversal",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Dumdum Uppercut",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Earth-Shattering Stomp",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Elastic Bubbles",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Electric Shock",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Electric Stun Blast",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Electro Shocker",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Eradication Attack",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Eradication Gears",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Evil Hurricane",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Exhaust Flame",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Fang Strike",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Feather Slash",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Fif Cross",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Fifth Rush",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Fire Breath",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Fist of Ice",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Fist of the Beast King",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Flame Cannon",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Flame Dive",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Flaming Fist",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Forbidden Trident",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Fossil Bite",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Fox Fire",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Fox Tail",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Fox Tail Inferno",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Freeze Fang",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Frost Claw",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Full Moon Kick",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Fungus Crusher",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Galactic Flare",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Gauntlet Claw",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Gear Stinger",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Giga Destroyer",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Glare Eye",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Glide Horn",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Goblin Strike",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Golden Triangle",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Goldurian Rush",
+    "damageType": "HP Damage",
+    "imageName": "hp-damage-icon.png"
+  },
+  {
+    "name": "Grand Cross",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Grau Larm",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Grave Bone",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Great Weight",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Green Flare Breath",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Haley Storm",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Hard Rock Soul",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Harpoon Torpedo",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Hearts Attack",
+    "damageType": "Recovery",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "Heat Viper",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Heaven's Gate",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Heaven's Knuckle",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Heavy Metal Fire",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Hell Masquerade",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Holy Desire",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Holy Shot",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Horn Buster",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Hothead",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Howling Destroyer",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Howling Hertz",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Hunting Cannon",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Hydro Blaster",
+    "damageType": "Magic",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Hyper Cannon",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Hyper Heat",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Hyper Smell",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Iai Blade",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Ice Blast",
+    "damageType": "Magic",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Iceball Bomb",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Icicle Rod",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Inferno Divide",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Jamming Powder",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Justice Bullet",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Kirisute Gomen",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Kouyoujou: Hydro Descent",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Kunai Wing",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Legendary Dragon Blade",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Lightning Blade",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Lightning Javelin",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Lightning Paw",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Lightning Pile",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Little Horn",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Little Iron Beads",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Lizard Dance",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Lullabye Bubble",
+    "damageType": "Magic",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Lunatic Dance",
+    "damageType": "Magic",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Mad Dog Fire",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Marching Fishes",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Mature Poop",
+    "damageType": "HP Damage",
+    "imageName": "hp-damage-icon.png"
+  },
+  {
+    "name": "Maul Attack",
+    "damageType": "Buff",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Mega Burst",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Mega Flame",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Metal Armor Blade",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Metal Cannon",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Metal Drop",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Metal Meteor",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Meteor Shower",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Meteor Wing",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Mini Scissor Claw",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Miracle Bomb",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Mjölnir Thunder",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Moon Night Bomb",
+    "damageType": "Magic",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Musical Fist",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Nail Bone",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Nail Scratch",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Needle Spray",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Nightmare Syndrome",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Ninja Blade",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Nitro Stinger",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Nuclear Laser",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Oblivion Bird",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Pandora Dialogue",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Pepper Breath",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Pointer Arrow",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Poison Bubbles",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Poison Ivy",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Poop",
+    "damageType": "HP Damage",
+    "imageName": "hp-damage-icon.png"
+  },
+  {
+    "name": "Poop Bazooka",
+    "damageType": "HP Damage",
+    "imageName": "hp-damage-icon.png"
+  },
+  {
+    "name": "Poop Dunk",
+    "damageType": "HP Damage",
+    "imageName": "hp-damage-icon.png"
+  },
+  {
+    "name": "Poop Toss",
+    "damageType": "HP Damage",
+    "imageName": "hp-damage-icon.png"
+  },
+  {
+    "name": "Power Metal",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Pretty Attack",
+    "damageType": "Recovery",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "Pummel Peck",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Pummel Whack",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Puppy Howl",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Rain of Pollen",
+    "damageType": "Magic",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Rare Metal Poop",
+    "damageType": "HP Damage",
+    "imageName": "hp-damage-icon.png"
+  },
+  {
+    "name": "Rock Breaker",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Rock Fist",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Rock Soul",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Rolling Tackle",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Rosetta Stone",
+    "damageType": "Magic",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Royal Nuts",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Savage Emperor",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Scissor Claw",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Scissors Execution",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Scrapless Claw",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Seed Blast",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Shadow Sickle",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Shadow Wing",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Shama Hammer",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Shiny Ring",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Slamming Tusk",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Sludge",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Snake Bandage",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Snow Goblin Volt",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Snow Punch",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Soap Flower",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Soul Chopper",
+    "damageType": "HP Damage",
+    "imageName": "hp-damage-icon.png"
+  },
+  {
+    "name": "Spider Shooter",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Spike Buster",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Spiking Strike",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Spinning Needle",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Spiral Blow",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Spiral Edge",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Spiral Sword",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Spiral Twister",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Spirited Claws",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Spitfire Blast",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Spurting Ink",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Sticker Blade",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Sticky Net",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Stinger Surprise",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Strike Fishing",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Striver Cannon",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Stun Beat Blow",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Sub-Zero Ice Punch",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Summon",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Sunburst Dance",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Sunshine Beam",
+    "damageType": "Magic",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Super Slap",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Super Stinky Jet",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Symphony Crusher",
+    "damageType": "Magic",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Symphony No. 1",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Symphony No. 2",
+    "damageType": "Debuff",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Symphony No. 3",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Tail Hammer",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Talisman of Light",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Terrier Tornado",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "The King of Fists",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Thunder Cloud",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Tidal Wave",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Time Unlimited",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Top Gun",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Tri-Horn Attack",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Trident Arm",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Trident Revolver",
+    "damageType": "Buff",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Trident Saber",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Triple Forces",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Tropical Beak",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Turbo Stinger",
+    "damageType": "Physical",
+    "imageName": "unknown-icon.png"
+  },
+  {
+    "name": "Tusk Strikes",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Twenty Dive",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Twinkle Beam",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Unidentified Flying Kiss",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "V-Nova Blast",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Vantheon",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Vee Laser",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Veemon Headbutt",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Venom Blast",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Volcanic Strike",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Vulcan's Hammer",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Wind Cutter Sword",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Wolf Claw",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Zeppelin Explosion",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Special Skills",
+    "damageType": "Attachment Skills",
+    "imageName": "unknown-icon.png"
+  },
+  {
+    "name": "Fire",
+    "damageType": "Water",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Electricity",
+    "damageType": "Earth",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Light",
+    "damageType": "Dark",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Acceleration Boost",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Angel Ladder I",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Angel Ladder II",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Angel Ladder III",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Aqua Pressure I",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Aqua Pressure II",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Aqua Pressure III",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Attack Bind",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Attack Break",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Attack Charge",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Attack Field",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Attack Reflect",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Aura",
+    "damageType": "Recovery",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "Awesome Quake I",
+    "damageType": "Magic",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Awesome Quake II",
+    "damageType": "Magic",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Awesome Quake III",
+    "damageType": "Magic",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Burst Flame I",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Burst Flame II",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Burst Flame III",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Character Reversal",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Comet Hammer I",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Comet Hammer II",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Comet Hammer III",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Crescent Leaf I",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Crescent Leaf II",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Crescent Leaf III",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Critical Bind",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Critical Break",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Critical Charge",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Critical Field",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Crush Blade I",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Crush Blade II",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Crush Blade III",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Curse Barrier",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Diamond Dust I",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Diamond Dust II",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Diamond Dust III",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Dispel",
+    "damageType": "None",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "Frozen Bullet I",
+    "damageType": "Magic",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Frozen Bullet II",
+    "damageType": "Magic",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Frozen Bullet III",
+    "damageType": "Magic",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Full Metal Pile I",
+    "damageType": "Magic",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Full Metal Pile II",
+    "damageType": "Magic",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Full Metal Pile III",
+    "damageType": "Magic",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Gaia Blaster I",
+    "damageType": "Magic",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Gaia Blaster II",
+    "damageType": "Magic",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Gaia Blaster III",
+    "damageType": "Magic",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Gale Storm I",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Gale Storm II",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Gale Storm III",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Guard Bind",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Guard Break",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Guard Charge",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Guard Field",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Hate Charge",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Heal",
+    "damageType": "Recovery",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "Heavy Strike I",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Heavy Strike II",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Heavy Strike III",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Hell Crusher I",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Hell Crusher II",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Hell Crusher III",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Holy Light I",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Holy Light II",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Holy Light III",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Hydro Water I",
+    "damageType": "Magic",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Hydro Water II",
+    "damageType": "Magic",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Hydro Water III",
+    "damageType": "Magic",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Icicle Edge I",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Icicle Edge II",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Icicle Edge III",
+    "damageType": "Physical",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Idle Bubble",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Ignition Flare I",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Ignition Flare II",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Ignition Flare III",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Iron Slash I",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Iron Slash II",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Iron Slash III",
+    "damageType": "Physical",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Lethal Blizzard I",
+    "damageType": "Magic",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Lethal Blizzard II",
+    "damageType": "Magic",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Lethal Blizzard III",
+    "damageType": "Magic",
+    "imageName": "ice-icon.png"
+  },
+  {
+    "name": "Lightning Claw I",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Lightning Claw II",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Lightning Claw III",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Lunatic Gate I",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Lunatic Gate II",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Lunatic Gate III",
+    "damageType": "Physical",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Magic Bind",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Magic Break",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Magic Charge",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Magic Field",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Magic Reflect",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Magma Fall I",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Magma Fall II",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Magma Fall III",
+    "damageType": "Magic",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Meditator",
+    "damageType": "None",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "Mental Break",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Mental Charge",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Mental Field",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Nanomachine Break I",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Nanomachine Break II",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Nanomachine Break III",
+    "damageType": "Physical",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Needle Plant I",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Needle Plant II",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Needle Plant III",
+    "damageType": "Physical",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Nightmare I",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Nightmare II",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Nightmare III",
+    "damageType": "Magic",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Normalize",
+    "damageType": "None",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "Ocean Wave I",
+    "damageType": "Magic",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Ocean Wave II",
+    "damageType": "Magic",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Ocean Wave III",
+    "damageType": "Magic",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Panic Wisp",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Power Energy I",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Power Energy II",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Power Energy III",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Reset Body",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Restore",
+    "damageType": "None",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "Revive",
+    "damageType": "Recovery",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "Ripping Net",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Rune Forest I",
+    "damageType": "Magic",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Rune Forest II",
+    "damageType": "Magic",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Rune Forest III",
+    "damageType": "Magic",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Safety Guard",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Saint Knuckle I",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Saint Knuckle II",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Saint Knuckle III",
+    "damageType": "Physical",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Shadow Fang I",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Shadow Fang II",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Shadow Fang III",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Shine Burst I",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Shine Burst II",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Shine Burst III",
+    "damageType": "Magic",
+    "imageName": "light-icon.png"
+  },
+  {
+    "name": "Shock Plasma I",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Shock Plasma II",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Shock Plasma III",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Sonic Shot I",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Sonic Shot II",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Sonic Shot III",
+    "damageType": "Magic",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Soul Fear I",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Soul Fear II",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Soul Fear III",
+    "damageType": "Physical",
+    "imageName": "dark-icon.png"
+  },
+  {
+    "name": "Speed Bind",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Speed Break",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Speed Charge",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Speed Field",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Spell Boost",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Spirit Bind",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Status Barrier",
+    "damageType": "None",
+    "imageName": "buff-icon.png"
+  },
+  {
+    "name": "Stone Cleave I",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Stone Cleave II",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Stone Cleave III",
+    "damageType": "Physical",
+    "imageName": "earth-icon.png"
+  },
+  {
+    "name": "Tempest I",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Tempest II",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Tempest III",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Texture Blow",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Thorn Strike I",
+    "damageType": "Magic",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Thorn Strike II",
+    "damageType": "Magic",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Thorn Strike III",
+    "damageType": "Magic",
+    "imageName": "plant-icon.png"
+  },
+  {
+    "name": "Thruster Metal I",
+    "damageType": "Magic",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Thruster Metal II",
+    "damageType": "Magic",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Thruster Metal III",
+    "damageType": "Magic",
+    "imageName": "steel-icon.png"
+  },
+  {
+    "name": "Thunder Fall I",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Thunder Fall II",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Thunder Fall III",
+    "damageType": "Magic",
+    "imageName": "electricity-icon.png"
+  },
+  {
+    "name": "Tidal Stream I",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Tidal Stream II",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Tidal Stream III",
+    "damageType": "Physical",
+    "imageName": "water-icon.png"
+  },
+  {
+    "name": "Venom Trap",
+    "damageType": "None",
+    "imageName": "debuff-icon.png"
+  },
+  {
+    "name": "Void Ray I",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Void Ray II",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Void Ray III",
+    "damageType": "Magic",
+    "imageName": "null-icon.png"
+  },
+  {
+    "name": "Wind Claw I",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Wind Claw II",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Wind Claw III",
+    "damageType": "Physical",
+    "imageName": "wind-icon.png"
+  },
+  {
+    "name": "Wolkenapalm I",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Wolkenapalm II",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "Wolkenapalm III",
+    "damageType": "Physical",
+    "imageName": "fire-icon.png"
+  },
+  {
+    "name": "X-Aura",
+    "damageType": "Recovery",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "X-Heal",
+    "damageType": "Recovery",
+    "imageName": "recovery-icon.png"
+  },
+  {
+    "name": "X-Revive",
+    "damageType": "Recovery",
+    "imageName": "recovery-icon.png"
+  }
+]

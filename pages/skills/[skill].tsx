@@ -4,7 +4,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Geist, Geist_Mono } from 'next/font/google';
 import digimonData from '../../public/data/digimon-data.json';
-import { getImageUrl, getDigimonImagePath } from '../../utils/digimon';
+import skillsData from '../../public/data/skills.json';
+import { getImageUrl, getDigimonImagePath, getSkillIconPath } from '../../utils/digimon';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -80,9 +81,15 @@ export default function SkillDetail() {
 
     if (!foundSkill) return null;
 
+    // Find matching skill metadata from skills.json
+    const skillMetadata = skillsData.find(
+      (s) => s.name === foundSkill?.name
+    );
+
     return {
       skill: foundSkill,
       digimon: digimonList,
+      metadata: skillMetadata,
     };
   }, [skillSlug]);
 
@@ -105,6 +112,7 @@ export default function SkillDetail() {
 
   const skill: Skill = skillData.skill;
   const digimon: DigimonWithSkill[] = skillData.digimon;
+  const metadata = skillData.metadata;
 
   return (
     <div
@@ -117,7 +125,26 @@ export default function SkillDetail() {
 
         {/* Skill Information */}
         <div className="bg-gray-800 rounded-lg p-6 border border-gray-700 mb-8">
-          <h1 className="text-4xl font-bold mb-4 text-blue-400">{skill.name}</h1>
+          <div className="flex items-center gap-4 mb-4">
+            {metadata?.imageName && (
+              <div className="relative w-16 h-16 flex-shrink-0">
+                <Image
+                  src={getSkillIconPath(metadata.imageName)}
+                  alt={skill.name}
+                  fill
+                  className="object-contain"
+                />
+              </div>
+            )}
+            <div>
+              <h1 className="text-4xl font-bold text-blue-400">{skill.name}</h1>
+              {metadata?.damageType && (
+                <div className="text-sm text-gray-400 mt-1">
+                  Type: <span className="text-yellow-400">{metadata.damageType}</span>
+                </div>
+              )}
+            </div>
+          </div>
 
           <div className="text-lg text-gray-300 mb-6">{skill.description}</div>
 

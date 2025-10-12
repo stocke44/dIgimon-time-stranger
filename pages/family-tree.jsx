@@ -46,7 +46,8 @@ export default function FamilyTree() {
         const newPath = [...currentPath, {
           name: digimon.name,
           requirements: currentPath.length > 0 ? currentPath[currentPath.length - 1].nextRequirements : [],
-          isSelected: name === startName
+          isSelected: name === startName,
+          isForwardEvolution: true
         }];
 
         // If no more evolutions, this is a complete forward path
@@ -89,7 +90,8 @@ export default function FamilyTree() {
                   {
                     name: digimon.name,
                     requirements: evolvesIntoTarget.requirements || [],
-                    nextRequirements: evolvesIntoTarget.requirements || []
+                    nextRequirements: evolvesIntoTarget.requirements || [],
+                    isForwardEvolution: false
                   }
                 ]);
               });
@@ -153,7 +155,7 @@ export default function FamilyTree() {
 
         <p className="mb-8 text-gray-300">
           Select a Digimon to view its complete evolution family tree.
-          Blue arrows show forward evolutions, red arrows show de-evolutions (previous forms).
+          <span className="text-blue-400"> Blue arrows</span> show digivolutions (forward evolutions), <span className="text-red-400">red arrows</span> show dedigivolutions (previous forms).
         </p>
 
         {/* Search Input */}
@@ -228,7 +230,7 @@ export default function FamilyTree() {
 
                         {/* Arrow between digimon */}
                         {stepIndex < path.length - 1 && (
-                          <div className="text-xl text-blue-400">→</div>
+                          <div className={`text-xl ${path[stepIndex + 1].isForwardEvolution ? 'text-blue-400' : 'text-red-400'}`}>→</div>
                         )}
                       </div>
                     ))}

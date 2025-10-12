@@ -32,3 +32,24 @@ export const getImageUrl = (name: string): string => {
 export const getDigimonImagePath = (name: string): string => {
     return `${basePath}/images/digimon/${getImageUrl(name)}.png`;
 };
+
+/**
+ * Gets the full image path for a skill icon
+ * @param imageName - The image filename from skills.json (e.g., "fire-icon.png")
+ * @returns The full path to the skill icon
+ *
+ * @example
+ * getSkillIconPath("fire-icon.png") // returns "/images/icons/fire-icon.png"
+ * getSkillIconPath("water-icon.png") // returns "/images/icons/water-icon.png"
+ * getSkillIconPath("hp-damage-icon.png") // returns "/images/icons/null-icon.png" (fallback)
+ */
+export const getSkillIconPath = (imageName: string): string => {
+    // Map missing icons to null-icon.png as fallback
+    const iconMap: Record<string, string> = {
+        'hp-damage-icon.png': 'null-icon.png',
+        'unknown-icon.png': 'null-icon.png',
+    };
+
+    const iconFile = iconMap[imageName] || imageName;
+    return `${basePath}/images/icons/${iconFile}`;
+};
